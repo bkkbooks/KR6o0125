@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6o0125/v1
+canonical_location: https://kanripo.org/bkk/KR6o0125/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 那先比丘經
+  identifiers:
+    alt_id:
+    - T32n1670B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1670B.xml
+    old_id: T32n1670B
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0125_000.yaml, hash: 'sha256:ca695325d8e722a5cc09faba80968f1fb17c59138d476b792c1e4131a9ad9257'}
+  - {seq: 1, filename: KR6o0125_001.yaml, hash: 'sha256:f9413dc752e13e5c6986b9c184d6d9f003ca02247cbe6f69ac89972e8b173a60'}
+  - {seq: 2, filename: KR6o0125_002.yaml, hash: 'sha256:6bb5c3540135745877bf3eac3a9c2d3fa0ec1af1c681b6dba30e392c03174548'}
+  - {seq: 3, filename: KR6o0125_003.yaml, hash: 'sha256:769716d9f17d9b697ddb99ad2d1151d04d176dd53ee5bacdeda4b1b3908e1111'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0125_001.markers.yaml, hash: 'sha256:ff3a6bf48a3eb1ba0b63885aee21aadaed215792872d20ce39b7d27a4a7cc00f'}
+  - {seq: 2, role: markers, filename: assets/KR6o0125_002.markers.yaml, hash: 'sha256:882c63d2b517d40215ad349361ed03993f185f5454e468b98c02cc6db99c7a2c'}
+  - {seq: 3, role: markers, filename: assets/KR6o0125_003.markers.yaml, hash: 'sha256:d3d5668f96015efd4db6180adf53b1f6052cfbb75edbf77185b3dfe4c032a508'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0125_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8956
+  label: 那先比丘經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0125_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8154
+  label: 那先比丘經卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0125_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 5568
+  label: 那先比丘經卷下
+  type: juan
+  level: 1
+hash: sha256:2603d25206d8eada288ab9ace929d14ea41ab68dfb2490d98a0b5739a77a4d79
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
