@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0125/v1
 canonical_location: https://kanripo.org/bkk/KR6o0125/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 那先比丘經
   identifiers:
@@ -34,14 +34,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0125_000.yaml, hash: 'sha256:ca695325d8e722a5cc09faba80968f1fb17c59138d476b792c1e4131a9ad9257'}
-  - {seq: 1, filename: KR6o0125_001.yaml, hash: 'sha256:b2c319bf5ce278671d15db17d9df68e210bcdb02f6e509811fb32075b08de564'}
-  - {seq: 2, filename: KR6o0125_002.yaml, hash: 'sha256:1205a049ab7e17b6f6465c8166b2583e92e5d44bf7d5909e9bab65a255f1a26e'}
-  - {seq: 3, filename: KR6o0125_003.yaml, hash: 'sha256:92ac11d4119d4133675eb3aadca340ac2c9376782fa179572bb335000c5ed0ab'}
+  - {seq: 1, filename: KR6o0125_001.yaml, hash: 'sha256:687d3f9499f993f0567696fbbbd192c7c129d27d3b2cc733f8d80f494cfa1b13'}
+  - {seq: 2, filename: KR6o0125_002.yaml, hash: 'sha256:1cd85c8f8d4aea63584e1a259ed9a5df8ae3153c52e57b7d098d88a3f2121026'}
+  - {seq: 3, filename: KR6o0125_003.yaml, hash: 'sha256:ed09dbc363669a3f7793046c3bca33960aacef2b2c7cf09b389ea5ca93c9c045'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0125_000.markers.yaml, hash: 'sha256:fb69e14d6d670a017f54a630650c71d3ceb0760fdf433bf128f809ab277bd49f'}
-  - {seq: 1, role: markers, filename: assets/KR6o0125_001.markers.yaml, hash: 'sha256:d33bd6afb35b12cd917330c0c3ba755506483c0776cf16604dad7faa2b9e8880'}
-  - {seq: 2, role: markers, filename: assets/KR6o0125_002.markers.yaml, hash: 'sha256:006a7d84b497c4490f08966d3399fe4c0bfdcb1ec40dc1daadb1123b5dbc244d'}
-  - {seq: 3, role: markers, filename: assets/KR6o0125_003.markers.yaml, hash: 'sha256:f80019ec9eb5f141ca42f426fa39f41ba08920fcc2e18bb0597f90629c7ecdc9'}
+  - {seq: 1, role: markers, filename: assets/KR6o0125_001.markers.yaml, hash: 'sha256:4b4d0b26a8dcdf6c7b3de48ace9f64462bb9f80208361980de3eb96815bc1e65'}
+  - {seq: 2, role: markers, filename: assets/KR6o0125_002.markers.yaml, hash: 'sha256:1d8889d089260b5ce7f749b1b21603e6bd1bd3fa119c308204d72b2755bf33e3'}
+  - {seq: 3, role: markers, filename: assets/KR6o0125_003.markers.yaml, hash: 'sha256:35b47eaa766a6d0fd043d6952a6cffd3860241884af6431e43f1efb455b0c1f9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -73,4 +73,7 @@ table_of_contents:
   label: 那先比丘經卷下
   type: juan
   level: 1
-hash: sha256:ef86bf018010889a4a90d9a971b1f1e6cb42025a99b2a8ad8cfdceb4d939d26d
+hash: sha256:30ed46dcf48fdfdc5e7f0c7eac4fd070bd293e502f7e531cf7cdb089e1be9397
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
