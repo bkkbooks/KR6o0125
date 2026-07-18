@@ -24,7 +24,7 @@ assets:
   - {seq: 2, filename: KR6o0125_002-T.yaml, hash: 'sha256:1205a049ab7e17b6f6465c8166b2583e92e5d44bf7d5909e9bab65a255f1a26e'}
   - {seq: 3, filename: KR6o0125_003-T.yaml, hash: 'sha256:92ac11d4119d4133675eb3aadca340ac2c9376782fa179572bb335000c5ed0ab'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0125_000-T.markers.yaml, hash: 'sha256:4f40b411566214be6228bc8569a8395720b2f1eb37b6bb0d7c71d7c6326818a9'}
+  - {seq: 0, role: markers, filename: assets/KR6o0125_000-T.markers.yaml, hash: 'sha256:15d991ed54cd03ab5d9a45ca083a3773fc64899a1e4e921b3ce7a15df5f93820'}
   - {seq: 1, role: markers, filename: assets/KR6o0125_001-T.markers.yaml, hash: 'sha256:b9798de49291b95d9a19ce7e9bb20348f03db17a2ce19756a3686339221d170b'}
   - {seq: 2, role: markers, filename: assets/KR6o0125_002-T.markers.yaml, hash: 'sha256:495b141f846737f1893f2e17084c79c1d205313bd68d6d0a0f0b84cfc44e0bfe'}
   - {seq: 3, role: markers, filename: assets/KR6o0125_003-T.markers.yaml, hash: 'sha256:be0473870c9969643cb51c938c2eaa6e2a82ae11a0856b3013a4caee5b7a329c'}
@@ -59,4 +59,4 @@ table_of_contents:
   label: 那先比丘經卷下
   type: juan
   level: 1
-hash: sha256:33b0067f1ff8bb4a2b18c8def3138e4c1b7541abaaba74638c3bd5edee20aca8
+hash: sha256:b8b7a91afe57805818256c0cc9c75d944fef1329b2e32c3e45d9f4e9aceeb572

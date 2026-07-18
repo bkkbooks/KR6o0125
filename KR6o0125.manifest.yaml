@@ -38,7 +38,7 @@ assets:
   - {seq: 2, filename: KR6o0125_002.yaml, hash: 'sha256:1cd85c8f8d4aea63584e1a259ed9a5df8ae3153c52e57b7d098d88a3f2121026'}
   - {seq: 3, filename: KR6o0125_003.yaml, hash: 'sha256:ed09dbc363669a3f7793046c3bca33960aacef2b2c7cf09b389ea5ca93c9c045'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0125_000.markers.yaml, hash: 'sha256:fb69e14d6d670a017f54a630650c71d3ceb0760fdf433bf128f809ab277bd49f'}
+  - {seq: 0, role: markers, filename: assets/KR6o0125_000.markers.yaml, hash: 'sha256:bf136fd44533a7bed00d1b1b45c9c287e1b5bb7aed3bd5e430bb3f4dc212f4f0'}
   - {seq: 1, role: markers, filename: assets/KR6o0125_001.markers.yaml, hash: 'sha256:4b4d0b26a8dcdf6c7b3de48ace9f64462bb9f80208361980de3eb96815bc1e65'}
   - {seq: 2, role: markers, filename: assets/KR6o0125_002.markers.yaml, hash: 'sha256:1d8889d089260b5ce7f749b1b21603e6bd1bd3fa119c308204d72b2755bf33e3'}
   - {seq: 3, role: markers, filename: assets/KR6o0125_003.markers.yaml, hash: 'sha256:35b47eaa766a6d0fd043d6952a6cffd3860241884af6431e43f1efb455b0c1f9'}
@@ -73,7 +73,7 @@ table_of_contents:
   label: 那先比丘經卷下
   type: juan
   level: 1
-hash: sha256:30ed46dcf48fdfdc5e7f0c7eac4fd070bd293e502f7e531cf7cdb089e1be9397
+hash: sha256:940aae756c042265182d63cd127f2c056c58bdc2b304eb4acff7d9fde0a33048
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
